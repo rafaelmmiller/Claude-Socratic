@@ -115,11 +115,11 @@ Statuses: `✅ Solid`, `⚠️ Shaky`, `❌ Struggling`. The log never shrinks �
 ## File structure
 
 ```
-project/
+learning-env/
 ├── CLAUDE.md          # Claude's teaching rules (edit this as you learn what works)
 ├── KNOWLEDGE.md       # Your current knowledge state per concept, with history
 ├── README.md          # This file
-├── htmx-rust/
+├── project-1/
 │   ├── SESSIONS.md    # All session logs with Q&A and review feedback
 │   └── src/
 └── .claude/
